@@ -1,10 +1,10 @@
 # Hi, I'm Prajwal 👋
 
-**Aspiring Data Analyst** · MCA, Lovely Professional University · Gurugram, India
+**Data Analyst** · MCA, Lovely Professional University · Gurugram, India
 
 I turn messy data into clear business decisions. I clean and query data with **SQL** and **Python**, analyse it in **Excel**, and tell the story in **Power BI** dashboards. I also automate repetitive reporting with **n8n**.
 
-🎯 **Open to Data Analyst roles (fresher)**
+🎯 **Open to Data Analyst roles**
 
 ---
 
@@ -37,7 +37,7 @@ I turn messy data into clear business decisions. I clean and query data with **S
 ---
 
 ### 💼 Experience
-- **Collegedunia Pvt. Ltd.**
+- **Data Analyst**, Collegedunia Pvt. Ltd.
 
 ### 🎓 Education
 - **MCA (Master of Computer Applications)**, Lovely Professional University
